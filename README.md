@@ -11,7 +11,7 @@ portfolio & delivery. Black / white / grey theme with an amber-gold accent.
 ## Stack
 
 Plain, dependency-free **static HTML + CSS + vanilla JavaScript** — no framework, no build
-step. That keeps it fast, easy to host on GitHub Pages, and simple to extend (articles are
+step. That keeps it fast, easy to host on GitHub Pages, and simple to extend (thought pieces are
 just flat HTML files — no CMS needed).
 
 ## Structure
@@ -19,12 +19,13 @@ just flat HTML files — no CMS needed).
 ```
 .
 ├── index.html                 # Single-page profile (skills, values, behaviours)
-├── articles.html              # Article index / listing
+├── thoughts.html              # Thoughts index / listing
+├── articles.html              # Redirect stub (old URL) → thoughts.html
 ├── contact.html               # How to get in touch (email + LinkedIn)
 ├── 404.html                   # Branded not-found page
-├── articles/
-│   ├── _template.html         # Copy this to create a new article
-│   └── scaling-a-fintech-team.html
+├── thoughts/
+│   ├── _template.html         # Copy this to create a new piece
+│   └── ai-wont-end-work.html
 ├── assets/
 │   ├── css/styles.css         # Design system + all styles
 │   ├── js/main.js             # Scroll reveal, stat counters, mobile nav
@@ -43,15 +44,15 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-## Adding a new article
+## Adding a new thought piece
 
 1. Copy the template:
    ```bash
-   cp articles/_template.html articles/my-new-article.html
+   cp thoughts/_template.html thoughts/my-new-piece.html
    ```
 2. Edit the `<title>`, meta description, header (category, title, date) and body
    (use `<h2>`, `<h3>`, `<p>`, `<ul>`, `<blockquote>`, `<a>`).
-3. Add a card linking to it near the top of the list in **`articles.html`**
+3. Add a card linking to it near the top of the list in **`thoughts.html`**
    (newest first) — copy an existing `<article class="article-card">` block.
 4. Commit and push to `main` — the pipeline deploys automatically.
 

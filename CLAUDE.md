@@ -5,8 +5,9 @@ Project context for Claude Code working in this repository.
 ## What this is
 Personal profile website for **Jaspal Singh** — a clean, modern static site
 (technology leadership / portfolio & delivery). Plain HTML + CSS + vanilla JS,
-no build step. Articles are flat HTML files (no CMS); new ones are made by
-copying `articles/_template.html`.
+no build step. The writing section is called **Thoughts** (`thoughts.html`); pieces
+are flat HTML files in `thoughts/` (no CMS), made by copying
+`thoughts/_template.html`. `articles.html` is only a redirect stub for the old URL.
 
 ## Important facts to remember
 - **Contact email `email@jaspalsingh.consulting` is Jaspal's REAL address — not a
