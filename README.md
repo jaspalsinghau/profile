@@ -23,6 +23,9 @@ just flat HTML files — no CMS needed).
 ├── articles.html              # Redirect stub (old URL) → thoughts.html
 ├── contact.html               # How to get in touch (email + LinkedIn)
 ├── 404.html                   # Branded not-found page
+├── robots.txt                 # Crawler rules (search + AI) and sitemap pointer
+├── sitemap.xml                # Page list for search engines
+├── llms.txt                   # Plain-text site summary for AI assistants
 ├── thoughts/
 │   ├── _template.html         # Copy this to create a new piece
 │   └── ai-wont-end-work.html
@@ -52,9 +55,24 @@ python3 -m http.server 8000
    ```
 2. Edit the `<title>`, meta description, header (category, title, date) and body
    (use `<h2>`, `<h3>`, `<p>`, `<ul>`, `<blockquote>`, `<a>`).
+   The template's head has an SEO block: replace every `SLUG`, `TITLE`, `SUMMARY` and
+   `YYYY-MM-DD` (canonical URL, Open Graph, and the JSON-LD `BlogPosting`).
 3. Add a card linking to it near the top of the list in **`thoughts.html`**
-   (newest first) — copy an existing `<article class="article-card">` block.
-4. Commit and push to `main` — the pipeline deploys automatically.
+   (newest first) — copy an existing `<article class="article-card">` block, and add the
+   piece to the `blogPost` list in that page's JSON-LD.
+4. Add the URL to **`sitemap.xml`** and a one-line summary to **`llms.txt`**.
+5. Commit and push to `main` — the pipeline deploys automatically.
+
+## Search & AI discoverability
+
+- Every page has a canonical URL, Open Graph / Twitter tags and schema.org JSON-LD
+  (`Person`, `WebSite`, `ProfilePage`, `Blog`, `BlogPosting`, `ContactPage`, `BreadcrumbList`).
+- `robots.txt` welcomes search and AI crawlers and points to `sitemap.xml`.
+- `llms.txt` is a plain-text site summary for AI assistants (llmstxt.org convention).
+  Keep its facts in step with the profile page.
+- Key figures (e.g. the stat counters) live in the HTML, not only in JavaScript, so
+  crawlers that don't run JS still read them.
+- Social preview image: `assets/og-image.png` (1200×630).
 
 ## Deployment
 

@@ -1,0 +1,28 @@
+# Jaspal Singh
+
+> Jaspal Singh is a technology executive based in Melbourne, Australia, with 20+ years building the people, capability and technology that transform organisational strategy into tangible results. Specialist in technology strategy and leadership, portfolio and program delivery and operating model design across technology, financial services (fintech, wealthtech, banking) and energy.
+
+Key facts, as stated on this site:
+
+- Most recent role: General Manager – Portfolio & Delivery at Pepperstone (2023 – 2025), a global fintech (CFD/FX) scaleup; 2IC to the CTO; operating model design and implementation.
+- Earlier: Program Manager – Digital Transformation at Pepperstone (2022 – 2023, $30M 24/7 proprietary retail trading platform); Program Manager – Regulatory & Compliance at EnergyAustralia (2020 – 2022, $20M+ program, 1.5M+ customers); Delivery Director at AKQA (2017 – 2019, 150+ person creative design studio, $30M+ portfolio of customer products); PMO, program and consulting roles at AusNet, NAB, Origin Energy, Jemena, United Energy, BearingPoint (KPMG) and SS&C.
+- Scale: scaled a global function from 100 to 250+ people; managed $50M+ technology portfolios; led teams across Australia, Europe and Asia.
+- Education and certifications: Master of Business Systems and Bachelor of Commerce (Monash University); Executive Mastermind; Harvard ManageMentor; PRINCE2; SAFe; Scrum.
+- Leadership values: transparency, empowerment, ownership and integrity.
+- Open to senior leadership and contract leadership engagements in financial services, fintech and wealthtech where technology is a genuine growth enabler.
+- This site was designed and built by Jaspal Singh using only Claude Code, with GitHub, GitHub Actions and GitHub Pages.
+
+## Profile
+
+- [Profile](https://jaspalsingh.consulting/): Who Jaspal is, leadership capabilities, values, career snapshot, education and certifications.
+- [Contact](https://jaspalsingh.consulting/contact.html): Email email@jaspalsingh.consulting or LinkedIn.
+
+## Thoughts
+
+- [Thoughts index](https://jaspalsingh.consulting/thoughts.html): Writing on technology, economics and leadership.
+- [AI Won't End Work. It Will Reprice It.](https://jaspalsingh.consulting/thoughts/ai-wont-end-work.html) (December 2026): Why cheaper expertise means more demand, more work and higher-value roles for people. Argues via Baumol's cost disease that AI agents create a scalable supply of expert labour, lowering prices and lifting demand, making AI a capital allocation question, not a headcount one.
+
+## Optional
+
+- [LinkedIn](https://www.linkedin.com/in/jaspalsinghau): Full experience.
+- [Experiments with AI](https://jaspalsinghau.github.io/experiments-with-ai/): Separate site of AI experiments.

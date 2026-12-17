@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FYWD0S2JZN"></script>
@@ -12,12 +12,66 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- ▼▼ EDIT THESE FOR EACH NEW ARTICLE ▼▼ -->
-  <title>Article title — Jaspal Singh</title>
-  <meta name="description" content="One-sentence summary of the article for search engines and link previews." />
+  <!-- ▼▼ EDIT THESE FOR EACH NEW ARTICLE ▼▼
+       Replace every SLUG, TITLE, SUMMARY and YYYY-MM-DD below (head and JSON-LD).
+       Then add the URL to /sitemap.xml and a line to /llms.txt. -->
+  <title>TITLE — Jaspal Singh</title>
+  <meta name="description" content="SUMMARY: one or two sentences for search engines, AI answers and link previews." />
+  <link rel="canonical" href="https://jaspalsingh.consulting/thoughts/SLUG.html" />
+  <meta property="og:title" content="TITLE — Jaspal Singh" />
+  <meta property="og:description" content="SUMMARY" />
+  <meta property="og:url" content="https://jaspalsingh.consulting/thoughts/SLUG.html" />
+  <meta property="article:published_time" content="YYYY-MM-DD" />
+  <meta property="article:section" content="Category" />
+  <meta name="twitter:title" content="TITLE — Jaspal Singh" />
+  <meta name="twitter:description" content="SUMMARY" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://jaspalsingh.consulting/thoughts/SLUG.html#article",
+        "headline": "TITLE",
+        "description": "SUMMARY",
+        "url": "https://jaspalsingh.consulting/thoughts/SLUG.html",
+        "mainEntityOfPage": "https://jaspalsingh.consulting/thoughts/SLUG.html",
+        "image": "https://jaspalsingh.consulting/assets/og-image.png",
+        "datePublished": "YYYY-MM-DD",
+        "dateModified": "YYYY-MM-DD",
+        "inLanguage": "en-AU",
+        "articleSection": "Category",
+        "keywords": ["keyword one", "keyword two"],
+        "author": { "@type": "Person", "@id": "https://jaspalsingh.consulting/#person", "name": "Jaspal Singh", "url": "https://jaspalsingh.consulting/" },
+        "publisher": { "@id": "https://jaspalsingh.consulting/#person" },
+        "isPartOf": { "@id": "https://jaspalsingh.consulting/thoughts.html#blog" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jaspalsingh.consulting/" },
+          { "@type": "ListItem", "position": 2, "name": "Thoughts", "item": "https://jaspalsingh.consulting/thoughts.html" },
+          { "@type": "ListItem", "position": 3, "name": "TITLE", "item": "https://jaspalsingh.consulting/thoughts/SLUG.html" }
+        ]
+      }
+    ]
+  }
+  </script>
   <!-- ▲▲ -------------------------------- ▲▲ -->
 
   <meta name="author" content="Jaspal Singh" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="me" href="https://www.linkedin.com/in/jaspalsinghau" />
+  <meta name="theme-color" content="#0d0d0f" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Jaspal Singh" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:image" content="https://jaspalsingh.consulting/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://jaspalsingh.consulting/assets/og-image.png" />
   <!-- Paths use ../ because these pages live in /thoughts/ -->
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -54,7 +108,7 @@
         <!-- ▼ EDIT ▼ -->
         <span class="eyebrow">Category · X min read</span>
         <h1>Article title goes here</h1>
-        <div class="article-hero__meta">By Jaspal Singh · Month YYYY</div>
+        <div class="article-hero__meta">By Jaspal Singh · <time datetime="YYYY-MM-DD">Month YYYY</time></div>
         <!-- ▲ EDIT ▲ -->
       </div>
     </header>

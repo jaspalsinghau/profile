@@ -21,6 +21,15 @@ are flat HTML files in `thoughts/` (no CMS), made by copying
   served at https://jaspalsinghau.github.io/experiments-with-ai/. AI experiments,
   including pieces written by other models such as Gemini, go there, not in Thoughts.
 
+## SEO / AI search
+- Every page carries canonical, Open Graph, Twitter and schema.org JSON-LD in `<head>`.
+  The full `Person` entity (`https://jaspalsingh.consulting/#person`) lives on `index.html`;
+  other pages reference it by `@id`. Keep career facts there, in `llms.txt` and on the
+  page in sync.
+- New thought pieces: fill the template's SEO block, then update `thoughts.html` JSON-LD,
+  `sitemap.xml` and `llms.txt`.
+- Keep important facts in static HTML (not JS-only) so non-JS AI crawlers can read them.
+
 ## Deployment
 - Single pipeline: `.github/workflows/deploy.yml` deploys to GitHub Pages on every
   push to `main` (and via manual `workflow_dispatch`). It auto-enables Pages
