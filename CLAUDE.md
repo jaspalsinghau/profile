@@ -18,7 +18,9 @@ are flat HTML files in `thoughts/` (no CMS), made by copying
 - The GitHub repository is named `profile` (it was renamed from `personal_site`).
 - The nav link "Experiments with AI ↗" points to the separate experiments site,
   repo `jaspalsinghau/experiments-with-ai` (renamed from `experiments-with-claude`),
-  served at https://jaspalsinghau.github.io/experiments-with-ai/. AI experiments,
+  served at https://experiments.jaspalsingh.consulting/ (the old
+  https://jaspalsinghau.github.io/experiments-with-ai/ address redirects there; always link the
+  subdomain directly). AI experiments,
   including pieces written by other models such as Gemini, go there, not in Thoughts.
 
 ## SEO / AI search
