@@ -25,4 +25,4 @@ Key facts, as stated on this site:
 ## Optional
 
 - [LinkedIn](https://www.linkedin.com/in/jaspalsinghau): Full experience.
-- [Experiments with AI](https://jaspalsinghau.github.io/experiments-with-ai/): Separate site of AI experiments.
+- [Experiments with AI](https://experiments.jaspalsingh.consulting/): Separate site of AI experiments.
