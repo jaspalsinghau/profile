@@ -45,7 +45,9 @@
   }
 
   /* ----- Animated stat counters ------------------------------------------- */
-  /* Markup: <span class="stat__num" data-count="250" data-prefix="" data-suffix="+"> */
+  /* Markup: <div class="stat__num" data-count="250" data-prefix="" data-suffix="+">250<span class="unit">+</span></div>
+     The final value ships in the HTML so crawlers and AI agents that don't run
+     JavaScript read the real figure; JS resets it to 0 and counts up on scroll. */
   function animateCount(el) {
     var target = parseFloat(el.getAttribute("data-count"));
     var prefix = el.getAttribute("data-prefix") || "";
@@ -76,6 +78,12 @@
     if (!("IntersectionObserver" in window)) {
       counters.forEach(animateCount);
     } else {
+      if (!reduceMotion) {
+        counters.forEach(function (el) {
+          el.innerHTML = (el.getAttribute("data-prefix") || "") + "0" +
+            '<span class="unit">' + (el.getAttribute("data-suffix") || "") + "</span>";
+        });
+      }
       var cio = new IntersectionObserver(function (entries, obs) {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
